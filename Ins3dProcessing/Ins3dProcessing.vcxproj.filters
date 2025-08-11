@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\base">
+      <UniqueIdentifier>{125947f7-ce98-4d90-b8a3-91ea619e6057}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\base">
+      <UniqueIdentifier>{a8ff2d4d-1dde-4bf2-a906-1b137e4ea1d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Ins3dAssist">
+      <UniqueIdentifier>{a8cc3cc2-2176-49d8-b3c5-d055cd1c077d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Ins3dAssist">
+      <UniqueIdentifier>{a7450b49-be74-485c-9bfe-342fdb50d334}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\InsCircleStitch">
+      <UniqueIdentifier>{bee334b2-043b-4b5d-bba9-94224b3014b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\InsCircleStitch">
+      <UniqueIdentifier>{eed298fd-5a01-44b3-b41a-f8dc7ab55811}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Ins16rangeHistogram">
+      <UniqueIdentifier>{eeb14e03-a75e-4644-a53d-250630e42209}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Ins16rangeHistogram">
+      <UniqueIdentifier>{a0ecd936-35ac-42a4-b85e-61823d0f6650}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Ins16rangeBinary">
+      <UniqueIdentifier>{f408c120-5f5c-47b1-93ae-466af59d26d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Ins16rangeBinary">
+      <UniqueIdentifier>{f9408eef-77d3-4f30-b347-b8b2f2f207ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\InsFitCylinder">
+      <UniqueIdentifier>{4cd13a4d-9410-4a58-9120-5c63dfd2ff3a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\InsFitCylinder">
+      <UniqueIdentifier>{c1974103-5916-4a60-8f8b-4a365a74bebe}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="Ins3dAssist.h">
+      <Filter>头文件\Ins3dAssist</Filter>
+    </ClInclude>
+    <ClInclude Include="InsCircleStitch.h">
+      <Filter>头文件\InsCircleStitch</Filter>
+    </ClInclude>
+    <ClInclude Include="Ins16rangeHistogram.h">
+      <Filter>头文件\Ins16rangeHistogram</Filter>
+    </ClInclude>
+    <ClInclude Include="Ins16rangeBinary.h">
+      <Filter>头文件\Ins16rangeBinary</Filter>
+    </ClInclude>
+    <ClInclude Include="InsFitCylinder.h">
+      <Filter>头文件\InsFitCylinder</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="Ins3dAssist.cpp">
+      <Filter>源文件\Ins3dAssist</Filter>
+    </ClCompile>
+    <ClCompile Include="Ins3dAssistDLL.cpp">
+      <Filter>源文件\Ins3dAssist</Filter>
+    </ClCompile>
+    <ClCompile Include="InsCircleStitch.cpp">
+      <Filter>源文件\InsCircleStitch</Filter>
+    </ClCompile>
+    <ClCompile Include="InsCircleStitchDLL.cpp">
+      <Filter>源文件\InsCircleStitch</Filter>
+    </ClCompile>
+    <ClCompile Include="Ins16rangeHistogram.cpp">
+      <Filter>源文件\Ins16rangeHistogram</Filter>
+    </ClCompile>
+    <ClCompile Include="Ins16rangeHistogramDLL.cpp">
+      <Filter>源文件\Ins16rangeHistogram</Filter>
+    </ClCompile>
+    <ClCompile Include="Ins16rangeBinary.cpp">
+      <Filter>源文件\Ins16rangeBinary</Filter>
+    </ClCompile>
+    <ClCompile Include="Ins16rangeBinaryDLL.cpp">
+      <Filter>源文件\Ins16rangeBinary</Filter>
+    </ClCompile>
+    <ClCompile Include="InsFitCylinder.cpp">
+      <Filter>源文件\InsFitCylinder</Filter>
+    </ClCompile>
+    <ClCompile Include="InsFitCylinderDLL.cpp">
+      <Filter>源文件\InsFitCylinder</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\version.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

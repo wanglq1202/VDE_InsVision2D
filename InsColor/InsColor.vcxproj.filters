@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\base">
+      <UniqueIdentifier>{cece2305-4323-428c-af8d-93c37ad79b09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\base">
+      <UniqueIdentifier>{70014f10-e110-4314-8d29-25d789d78178}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ColorSegment">
+      <UniqueIdentifier>{aebfb25f-fb61-4085-90dc-26d1e2f19265}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ColorSegment">
+      <UniqueIdentifier>{6e9b2f4e-036d-4d69-a617-c30b46ea9260}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ColorExtractor">
+      <UniqueIdentifier>{50477561-039d-4e23-80d1-d51fdaed5895}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ColorExtractor">
+      <UniqueIdentifier>{9f793d4b-8d65-443d-ac6f-21da72322ff9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ColorBinary">
+      <UniqueIdentifier>{c14da28e-c50a-41b2-b1f6-81b38c080409}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ColorHistogram">
+      <UniqueIdentifier>{4acb6fb7-b29f-47d2-8140-17c15e831d3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ColorBinary">
+      <UniqueIdentifier>{08563e55-c999-41b3-b391-4b99466c3830}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ColorHistogram">
+      <UniqueIdentifier>{d8e841e8-b1a5-4ac1-a8e0-b5b33843a0c0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorSegment.h">
+      <Filter>头文件\ColorSegment</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorExtractor.h">
+      <Filter>头文件\ColorExtractor</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorBinary.h">
+      <Filter>头文件\ColorBinary</Filter>
+    </ClInclude>
+    <ClInclude Include="ColorHistogram.h">
+      <Filter>头文件\ColorHistogram</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorSegment.cpp">
+      <Filter>源文件\ColorSegment</Filter>
+    </ClCompile>
+    <ClCompile Include="InsColorSegmentDLL.cpp">
+      <Filter>源文件\ColorSegment</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorExtractor.cpp">
+      <Filter>源文件\ColorExtractor</Filter>
+    </ClCompile>
+    <ClCompile Include="InsColorExtractorDLL.cpp">
+      <Filter>源文件\ColorExtractor</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorBinary.cpp">
+      <Filter>源文件\ColorBinary</Filter>
+    </ClCompile>
+    <ClCompile Include="InsColorBinaryDLL.cpp">
+      <Filter>源文件\ColorBinary</Filter>
+    </ClCompile>
+    <ClCompile Include="ColorHistogram.cpp">
+      <Filter>源文件\ColorHistogram</Filter>
+    </ClCompile>
+    <ClCompile Include="InsColorHistogramDLL.cpp">
+      <Filter>源文件\ColorHistogram</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\version.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

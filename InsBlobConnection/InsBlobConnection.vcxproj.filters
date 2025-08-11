@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\base">
+      <UniqueIdentifier>{77914630-583e-42a1-81fe-65fe132466fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\base">
+      <UniqueIdentifier>{7c8a0019-11f3-42b0-8b47-4f019e1dc851}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\RotatedRect">
+      <UniqueIdentifier>{f7559786-37db-4a92-a062-d390cbef6143}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\RotatedRect">
+      <UniqueIdentifier>{21597e71-9d0c-466c-98f6-17f956535010}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Binary">
+      <UniqueIdentifier>{822fc854-d8e7-4fb6-9e71-ce248423ff84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\GetRegionAndContours">
+      <UniqueIdentifier>{8e2047b9-d7f0-423f-8a74-dfa959bc03f6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="GetContours.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="OBB.h">
+      <Filter>头文件\RotatedRect</Filter>
+    </ClInclude>
+    <ClInclude Include="Vec2.h">
+      <Filter>头文件\RotatedRect</Filter>
+    </ClInclude>
+    <ClInclude Include="BlobResultType.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="blobassistfunctions.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="blobassisttypes.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="InsBlobConnection.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AngleRotatedRect.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MinAreaRotatedRectM.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PrincipalRotatedRect.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="InsBlobConnectionDLL.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="OBB.cpp">
+      <Filter>源文件\RotatedRect</Filter>
+    </ClCompile>
+    <ClCompile Include="Vec2.cpp">
+      <Filter>源文件\RotatedRect</Filter>
+    </ClCompile>
+    <ClCompile Include="blobassistfunctions.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="BoxBlurFilter.cpp">
+      <Filter>源文件\Binary</Filter>
+    </ClCompile>
+    <ClCompile Include="InsBlobConnectionBinaryzation.cpp">
+      <Filter>源文件\Binary</Filter>
+    </ClCompile>
+    <ClCompile Include="InsBlobConnectionMorphology.cpp">
+      <Filter>源文件\Binary</Filter>
+    </ClCompile>
+    <ClCompile Include="GetContours.cpp">
+      <Filter>源文件\GetRegionAndContours</Filter>
+    </ClCompile>
+    <ClCompile Include="GetConnection_Region.cpp">
+      <Filter>源文件\GetRegionAndContours</Filter>
+    </ClCompile>
+    <ClCompile Include="GetConnection_RegionPoints.cpp">
+      <Filter>源文件\GetRegionAndContours</Filter>
+    </ClCompile>
+    <ClCompile Include="InsBlobConnectionControl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="InsBlobSelectFeatures.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="InsBlobCountFeatures.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="InsBlobConnectionDLL.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="GetConnection_Features.cpp">
+      <Filter>源文件\GetRegionAndContours</Filter>
+    </ClCompile>
+    <ClCompile Include="GetConnection_RegionProcessing.cpp">
+      <Filter>源文件\GetRegionAndContours</Filter>
+    </ClCompile>
+    <ClCompile Include="AngleRotatedRect.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MinAreaRotatedRectM.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PrincipalRotatedRect.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\version.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

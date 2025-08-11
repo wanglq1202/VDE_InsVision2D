@@ -1,0 +1,272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\base">
+      <UniqueIdentifier>{72a84c5c-bdcf-4582-bea1-354f17622731}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\base">
+      <UniqueIdentifier>{cfed69ae-0965-4a36-91ac-59b5711e964b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Sobel">
+      <UniqueIdentifier>{d9db79dd-b4b5-4b25-9990-08f96f0be833}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CopyRegion">
+      <UniqueIdentifier>{163bc8dc-6633-43ae-8f07-2118daa850e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImageConvert">
+      <UniqueIdentifier>{2d3cf612-76a8-4568-92ee-b0f05484a94c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Histogram">
+      <UniqueIdentifier>{caa7eaac-2291-4f36-be48-5ec579dc62af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\PixelMap">
+      <UniqueIdentifier>{d75558ac-6206-4a4f-b193-cc8c198865b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\IPOneImage">
+      <UniqueIdentifier>{9f725806-3824-4668-92e0-1626d1457ed5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\IPTwoImage">
+      <UniqueIdentifier>{dfb928b1-7630-4003-8254-b7237b5cd7ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CopyRegion">
+      <UniqueIdentifier>{e4704d4c-b08a-4385-9bf8-75ceb1536b4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Histogram">
+      <UniqueIdentifier>{c8e2a9cf-d74b-4f74-b833-3e937ce3bfe0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ImageConvert">
+      <UniqueIdentifier>{5016e706-521e-43d4-ab84-6785555e5a8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\IPOneImage">
+      <UniqueIdentifier>{bd4d71e3-2128-497b-879c-daf635356a4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\IPTwoImage">
+      <UniqueIdentifier>{7872976b-0042-4943-b3ad-2025ab52c34b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\PixelMap">
+      <UniqueIdentifier>{4cbc7f15-afc9-4e38-84dd-12c3e35fe469}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Sobel">
+      <UniqueIdentifier>{077d7d65-f263-4438-b52b-bea90614fb80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\IlluminationCorrector">
+      <UniqueIdentifier>{bc99fd5e-9a3e-42c9-b967-931b159a115f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\IlluminationCorrector">
+      <UniqueIdentifier>{0fbc4965-5dbb-41ce-a6e7-27d90c29ba00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\AffineTranform">
+      <UniqueIdentifier>{a052f07f-7f39-4f35-ab15-c0c61cd69035}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\AffineTransform">
+      <UniqueIdentifier>{2a204b7e-ab24-4f2b-8e54-34cf640162ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CircularUnwrapping">
+      <UniqueIdentifier>{7e589c7e-9579-4252-a115-1272fdafa227}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CircularUnwrapping">
+      <UniqueIdentifier>{c51333bf-1488-4cc3-8ef9-22f96dacaf36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ArticulationEvaluation">
+      <UniqueIdentifier>{e2baef46-d1d7-4343-a5b7-66e5f7d53da9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ArticulationEvaluation">
+      <UniqueIdentifier>{219d42c8-d5fc-4e22-85a0-3209e7565657}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\DrawMask">
+      <UniqueIdentifier>{950410dd-04a7-419b-bdf5-8aba88a9ad7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\DrawMask">
+      <UniqueIdentifier>{6acb791a-2c86-40e1-b2fd-9c931c561b8e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ImageStitch">
+      <UniqueIdentifier>{7d05585d-2bc6-4029-bd7a-630d79ea2764}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImageStitch">
+      <UniqueIdentifier>{e4eda36c-54ab-4309-869f-a67782fb92e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImagesAverage">
+      <UniqueIdentifier>{e181bff4-2078-40fd-8257-6e456e4a5e65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ImagesAverage">
+      <UniqueIdentifier>{acf48311-4439-4d48-bf0a-8538067c54e3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="SobelEdgeTool.h">
+      <Filter>头文件\Sobel</Filter>
+    </ClInclude>
+    <ClInclude Include="HistogramTool.h">
+      <Filter>头文件\Histogram</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageConvertTool.h">
+      <Filter>头文件\ImageConvert</Filter>
+    </ClInclude>
+    <ClInclude Include="CopyRegionTool.h">
+      <Filter>头文件\CopyRegion</Filter>
+    </ClInclude>
+    <ClInclude Include="PixelMapTool.h">
+      <Filter>头文件\PixelMap</Filter>
+    </ClInclude>
+    <ClInclude Include="IPOneImageTool.h">
+      <Filter>头文件\IPOneImage</Filter>
+    </ClInclude>
+    <ClInclude Include="IPTwoImageTool.h">
+      <Filter>头文件\IPTwoImage</Filter>
+    </ClInclude>
+    <ClInclude Include="IlluminationCorrector.h">
+      <Filter>头文件\IlluminationCorrector</Filter>
+    </ClInclude>
+    <ClInclude Include="InsAffineTransformTool.h">
+      <Filter>头文件\AffineTransform</Filter>
+    </ClInclude>
+    <ClInclude Include="CircularUnwrapping.h">
+      <Filter>头文件\CircularUnwrapping</Filter>
+    </ClInclude>
+    <ClInclude Include="ArticulationEvaluation.h">
+      <Filter>头文件\ArticulationEvaluation</Filter>
+    </ClInclude>
+    <ClInclude Include="DrawMask.h">
+      <Filter>头文件\DrawMask</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageStitch.h">
+      <Filter>头文件\ImageStitch</Filter>
+    </ClInclude>
+    <ClInclude Include="ImagesAverage.h">
+      <Filter>头文件\ImagesAverage</Filter>
+    </ClInclude>
+    <ClInclude Include="CalibCheckerBoard.h">
+      <Filter>头文件\ImageStitch</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="CopyRegionTool.cpp">
+      <Filter>源文件\CopyRegion</Filter>
+    </ClCompile>
+    <ClCompile Include="CopyRegionToolDLL.cpp">
+      <Filter>源文件\CopyRegion</Filter>
+    </ClCompile>
+    <ClCompile Include="HistogramTool.cpp">
+      <Filter>源文件\Histogram</Filter>
+    </ClCompile>
+    <ClCompile Include="HistogramToolDLL.cpp">
+      <Filter>源文件\Histogram</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageConvertTool.cpp">
+      <Filter>源文件\ImageConvert</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageConvertToolDLL.cpp">
+      <Filter>源文件\ImageConvert</Filter>
+    </ClCompile>
+    <ClCompile Include="IPOneImageTool.cpp">
+      <Filter>源文件\IPOneImage</Filter>
+    </ClCompile>
+    <ClCompile Include="IPOneImageToolDLL.cpp">
+      <Filter>源文件\IPOneImage</Filter>
+    </ClCompile>
+    <ClCompile Include="IPTwoImageTool.cpp">
+      <Filter>源文件\IPTwoImage</Filter>
+    </ClCompile>
+    <ClCompile Include="IPTwoImageToolDLL.cpp">
+      <Filter>源文件\IPTwoImage</Filter>
+    </ClCompile>
+    <ClCompile Include="PixelMapTool.cpp">
+      <Filter>源文件\PixelMap</Filter>
+    </ClCompile>
+    <ClCompile Include="PixelMapToolDLL.cpp">
+      <Filter>源文件\PixelMap</Filter>
+    </ClCompile>
+    <ClCompile Include="SobelEdgeTool.cpp">
+      <Filter>源文件\Sobel</Filter>
+    </ClCompile>
+    <ClCompile Include="SobelEdgeToolDLL.cpp">
+      <Filter>源文件\Sobel</Filter>
+    </ClCompile>
+    <ClCompile Include="IlluminationCorrector.cpp">
+      <Filter>源文件\IlluminationCorrector</Filter>
+    </ClCompile>
+    <ClCompile Include="IlluminationCorrectorDLL.cpp">
+      <Filter>源文件\IlluminationCorrector</Filter>
+    </ClCompile>
+    <ClCompile Include="IPOneImage_modules.cpp">
+      <Filter>源文件\IPOneImage</Filter>
+    </ClCompile>
+    <ClCompile Include="SobelEdgePrivate.cpp">
+      <Filter>源文件\Sobel</Filter>
+    </ClCompile>
+    <ClCompile Include="InsAffineTransformTool.cpp">
+      <Filter>源文件\AffineTranform</Filter>
+    </ClCompile>
+    <ClCompile Include="InsAffineTransformToolDLL.cpp">
+      <Filter>源文件\AffineTranform</Filter>
+    </ClCompile>
+    <ClCompile Include="CircularUnwrapping.cpp">
+      <Filter>源文件\CircularUnwrapping</Filter>
+    </ClCompile>
+    <ClCompile Include="CircularUnwrappingDLL.cpp">
+      <Filter>源文件\CircularUnwrapping</Filter>
+    </ClCompile>
+    <ClCompile Include="ArticulationEvaluation.cpp">
+      <Filter>源文件\ArticulationEvaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="ArticulationEvaluationDLL.cpp">
+      <Filter>源文件\ArticulationEvaluation</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawMask.cpp">
+      <Filter>源文件\DrawMask</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawMaskDLL.cpp">
+      <Filter>源文件\DrawMask</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageStitch.cpp">
+      <Filter>源文件\ImageStitch</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageStitchDLL.cpp">
+      <Filter>源文件\ImageStitch</Filter>
+    </ClCompile>
+    <ClCompile Include="ImagesAverage.cpp">
+      <Filter>源文件\ImagesAverage</Filter>
+    </ClCompile>
+    <ClCompile Include="ImagesAverageDLL.cpp">
+      <Filter>源文件\ImagesAverage</Filter>
+    </ClCompile>
+    <ClCompile Include="SobelEdge_avx.cpp">
+      <Filter>源文件\Sobel</Filter>
+    </ClCompile>
+    <ClCompile Include="InsAffineTransform_avx.cpp">
+      <Filter>源文件\AffineTranform</Filter>
+    </ClCompile>
+    <ClCompile Include="IPOneImage_modules_avx.cpp">
+      <Filter>源文件\IPOneImage</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\version.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

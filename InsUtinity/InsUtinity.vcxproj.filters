@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\base">
+      <UniqueIdentifier>{9c97d22a-b942-423f-983c-35953459c137}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\base">
+      <UniqueIdentifier>{28752586-db0f-42b4-b58b-8868fd2e4a33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\WhiteBalance">
+      <UniqueIdentifier>{6f028604-5119-46f5-aa90-3f8b99407597}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CutRegion">
+      <UniqueIdentifier>{42ae8657-67f2-408a-979b-ea7935d8c27d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\illuminationCorrector">
+      <UniqueIdentifier>{bb0b328a-3921-49f1-b229-f94829a7b13d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\DetectMETHole">
+      <UniqueIdentifier>{28b19da2-0e73-48df-a6db-456653e1d81f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\methole_metmold">
+      <UniqueIdentifier>{eb99a1da-bbd4-4871-aeca-89a5e8c42c1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CATLMeasuregaps">
+      <UniqueIdentifier>{3a68bc31-aeab-4c53-bd81-f1195e5bf80e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\CATLMeasuregaps">
+      <UniqueIdentifier>{d27f730a-b5c9-41c9-8325-c56b7eedcfb1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="InsUtinity.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="IlluminationCorrector.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="InsWhiteBalance.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="blobassistfunctions.h">
+      <Filter>头文件\methole_metmold</Filter>
+    </ClInclude>
+    <ClInclude Include="blobassisttypes.h">
+      <Filter>头文件\methole_metmold</Filter>
+    </ClInclude>
+    <ClInclude Include="BlobResultType.h">
+      <Filter>头文件\methole_metmold</Filter>
+    </ClInclude>
+    <ClInclude Include="GetContours.h">
+      <Filter>头文件\methole_metmold</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageEnhancementMETHole.h">
+      <Filter>头文件\methole_metmold</Filter>
+    </ClInclude>
+    <ClInclude Include="InsDetectMEThole.h">
+      <Filter>头文件\methole_metmold</Filter>
+    </ClInclude>
+    <ClInclude Include="InsCATLMeasuregaps.h">
+      <Filter>头文件\CATLMeasuregaps</Filter>
+    </ClInclude>
+    <ClInclude Include="InsCATLMeasuregapsDLL.h">
+      <Filter>头文件\CATLMeasuregaps</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="InsWhiteBalance.cpp">
+      <Filter>源文件\WhiteBalance</Filter>
+    </ClCompile>
+    <ClCompile Include="InsWhiteBalanceDLL.cpp">
+      <Filter>源文件\WhiteBalance</Filter>
+    </ClCompile>
+    <ClCompile Include="InsUinity.cpp">
+      <Filter>源文件\CutRegion</Filter>
+    </ClCompile>
+    <ClCompile Include="InsUtinityDLL.cpp">
+      <Filter>源文件\CutRegion</Filter>
+    </ClCompile>
+    <ClCompile Include="IlluminationCorrector.cpp">
+      <Filter>源文件\illuminationCorrector</Filter>
+    </ClCompile>
+    <ClCompile Include="IlluminationCorrectorDLL.cpp">
+      <Filter>源文件\illuminationCorrector</Filter>
+    </ClCompile>
+    <ClCompile Include="InsDetectMEThole.cpp">
+      <Filter>源文件\DetectMETHole</Filter>
+    </ClCompile>
+    <ClCompile Include="InsDetectMETholeDLL.cpp">
+      <Filter>源文件\DetectMETHole</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageEnhancementMETHole.cpp">
+      <Filter>源文件\DetectMETHole</Filter>
+    </ClCompile>
+    <ClCompile Include="ImageEnhancementMETHole_c.cpp">
+      <Filter>源文件\DetectMETHole</Filter>
+    </ClCompile>
+    <ClCompile Include="blobassistfunctions.cpp">
+      <Filter>源文件\DetectMETHole</Filter>
+    </ClCompile>
+    <ClCompile Include="GetConnection_Region.cpp">
+      <Filter>源文件\DetectMETHole</Filter>
+    </ClCompile>
+    <ClCompile Include="GetContours.cpp">
+      <Filter>源文件\DetectMETHole</Filter>
+    </ClCompile>
+    <ClCompile Include="InsCATLMeasuregaps.cpp">
+      <Filter>源文件\CATLMeasuregaps</Filter>
+    </ClCompile>
+    <ClCompile Include="InsCATLMeasuregapsDLL.cpp">
+      <Filter>源文件\CATLMeasuregaps</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\version.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

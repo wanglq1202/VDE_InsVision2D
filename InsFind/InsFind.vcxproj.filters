@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\base">
+      <UniqueIdentifier>{8e8f4078-4af7-43c2-8968-43b4b9a227e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\base">
+      <UniqueIdentifier>{6a6d440a-644f-4916-ba8c-d7383b444f3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Caliper">
+      <UniqueIdentifier>{f369c869-9f89-491c-a44a-ab4aa8277b0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\FindLine">
+      <UniqueIdentifier>{1ac485d3-d2d1-4d29-8b42-1346fb7f8e1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\FindCircle">
+      <UniqueIdentifier>{c3f7c389-6838-46a8-8715-b9e86fa7a495}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\FindEllipse">
+      <UniqueIdentifier>{cb2708fa-fcd2-445c-bf18-04246d1af6cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Caliper">
+      <UniqueIdentifier>{4313d05c-e055-4dfe-afec-71adad3dd92a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\FindLine">
+      <UniqueIdentifier>{03e20f9f-16c1-4a17-b067-978cd9eda273}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\FindCircle">
+      <UniqueIdentifier>{0aeebdf5-8b97-4c7c-ac7f-000096c7f6be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\FindEllipse">
+      <UniqueIdentifier>{1eef3dc2-3461-45ac-8734-624de8a3c532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\FindCorner">
+      <UniqueIdentifier>{e0bca1da-5f1d-43a6-be0a-bb6fc8b90d28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\FindCorner">
+      <UniqueIdentifier>{4443c4a0-8809-4466-aa1f-b3d6a3f68db4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\FindLine3d">
+      <UniqueIdentifier>{5d90fd03-4dd9-409a-8697-6b4392bdb5d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\FindLine3D">
+      <UniqueIdentifier>{8521f2e3-3c75-4ce8-9c37-d93fd21597a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\LineMax">
+      <UniqueIdentifier>{1654ce9c-2a49-4f93-9d8b-8f000de7f7d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\LineMax">
+      <UniqueIdentifier>{53aaf85c-cdc6-4caf-bc27-40958f6bafef}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="CCaliperGraphics_Ins.h">
+      <Filter>头文件\Caliper</Filter>
+    </ClInclude>
+    <ClInclude Include="CCaliperGraphicsCircle.h">
+      <Filter>头文件\FindCircle</Filter>
+    </ClInclude>
+    <ClInclude Include="CCaliperGraphicsEllipse.h">
+      <Filter>头文件\FindEllipse</Filter>
+    </ClInclude>
+    <ClInclude Include="CCaliperGraphicsLine.h">
+      <Filter>头文件\FindLine</Filter>
+    </ClInclude>
+    <ClInclude Include="MetrologyCircleIns.h">
+      <Filter>头文件\FindCircle</Filter>
+    </ClInclude>
+    <ClInclude Include="MetrologyEllipseIns.h">
+      <Filter>头文件\FindEllipse</Filter>
+    </ClInclude>
+    <ClInclude Include="MetrologyLineIns.h">
+      <Filter>头文件\FindLine</Filter>
+    </ClInclude>
+    <ClInclude Include="Generic.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="ransac_ellipse2d.h">
+      <Filter>头文件\FindEllipse</Filter>
+    </ClInclude>
+    <ClInclude Include="ransac2d.h">
+      <Filter>头文件\base</Filter>
+    </ClInclude>
+    <ClInclude Include="FinderToolDLL.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MetrologyCornerIns.h">
+      <Filter>头文件\FindCorner</Filter>
+    </ClInclude>
+    <ClInclude Include="MetrologyLineIns3D.h">
+      <Filter>头文件\FindLine3D</Filter>
+    </ClInclude>
+    <ClInclude Include="InsLineMax.h">
+      <Filter>头文件\LineMax</Filter>
+    </ClInclude>
+    <ClInclude Include="AngleRotatedRect.h">
+      <Filter>头文件\LineMax</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="FinderToolDLL.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CCaliperGraphics_Ins.cpp">
+      <Filter>源文件\Caliper</Filter>
+    </ClCompile>
+    <ClCompile Include="CCaliperGraphicsCircle.cpp">
+      <Filter>源文件\FindCircle</Filter>
+    </ClCompile>
+    <ClCompile Include="CCaliperGraphicsEllipse.cpp">
+      <Filter>源文件\FindEllipse</Filter>
+    </ClCompile>
+    <ClCompile Include="CCaliperGraphicsLine.cpp">
+      <Filter>源文件\FindLine</Filter>
+    </ClCompile>
+    <ClCompile Include="Generic.cpp">
+      <Filter>源文件\base</Filter>
+    </ClCompile>
+    <ClCompile Include="MetrologyCircleIns.cpp">
+      <Filter>源文件\FindCircle</Filter>
+    </ClCompile>
+    <ClCompile Include="MetrologyLineIns.cpp">
+      <Filter>源文件\FindLine</Filter>
+    </ClCompile>
+    <ClCompile Include="MetrologyEllipseIns.cpp">
+      <Filter>源文件\FindEllipse</Filter>
+    </ClCompile>
+    <ClCompile Include="ransac_ellipse2d.cpp">
+      <Filter>源文件\FindEllipse</Filter>
+    </ClCompile>
+    <ClCompile Include="MetrologyCornerIns.cpp">
+      <Filter>源文件\FindCorner</Filter>
+    </ClCompile>
+    <ClCompile Include="MetrologyLineIns3D.cpp">
+      <Filter>源文件\FindLine3d</Filter>
+    </ClCompile>
+    <ClCompile Include="Finder3DToolDLL.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CCaliperGraphics_Ins_avx.cpp">
+      <Filter>源文件\Caliper</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\version.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
